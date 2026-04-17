@@ -1,0 +1,27 @@
+﻿ml.py:1: error: Skipping analyzing "sklearn.ensemble": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+ml.py:1: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports
+ml.py:21: error: List item 0 has incompatible type "Column[float]"; expected "int"  [list-item]
+ml.py:21: error: List item 1 has incompatible type "Column[int]"; expected "int"  [list-item]
+security.py:23: error: Incompatible default for argument "expires_delta" (default has type "None", argument has type "timedelta")  [assignment]
+security.py:23: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+security.py:23: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+addons\router.py:23: error: Incompatible types in assignment (expression has type "Any | None", variable has type "str")  [assignment]
+addons\router.py:124: error: Incompatible default for argument "details" (default has type "None", argument has type "str")  [assignment]
+addons\router.py:124: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+addons\router.py:124: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+addons\router.py:124: error: Incompatible default for argument "ip_address" (default has type "None", argument has type "str")  [assignment]
+main.py:14: error: Need type annotation for "API_CACHE" (hint: "API_CACHE: dict[<type>, <type>] = ...")  [var-annotated]
+main.py:77: error: Incompatible types in assignment (expression has type "Any | None", variable has type "str")  [assignment]
+main.py:126: error: Argument 1 to "send_mock_notification" has incompatible type "Column[str]"; expected "str"  [arg-type]
+main.py:135: error: Name "timedelta" is not defined  [name-defined]
+main.py:159: error: Argument 2 to "verify_password" has incompatible type "Column[str]"; expected "str"  [arg-type]
+main.py:163: error: Name "timedelta" is not defined  [name-defined]
+main.py:190: error: Argument 2 to "compute_sha256" has incompatible type "Column[str] | str"; expected "str"  [arg-type]
+main.py:199: error: Incompatible types in assignment (expression has type "bool", variable has type "Column[bool]")  [assignment]
+main.py:200: error: Incompatible types in assignment (expression has type "str", variable has type "Column[str]")  [assignment]
+main.py:228: error: Need type annotation for "tallies" (hint: "tallies: dict[<type>, <type>] = ...")  [var-annotated]
+main.py:230: error: Argument 1 to "decrypt_vote" has incompatible type "Column[str]"; expected "str"  [arg-type]
+main.py:317: error: Item "None" of "SystemSettings | None" has no attribute "is_election_open"  [union-attr]
+main.py:321: error: Item "None" of "SystemSettings | None" has no attribute "is_election_open"  [union-attr]
+main.py:329: error: Item "None" of "SystemSettings | None" has no attribute "is_election_open"  [union-attr]
+Found 21 errors in 4 files (checked 1 source file)

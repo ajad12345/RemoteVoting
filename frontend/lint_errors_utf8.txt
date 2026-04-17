@@ -1,0 +1,106 @@
+﻿
+> frontend@0.0.0 lint
+> eslint .
+
+
+C:\documents\miniproject\frontend\src\AdminDashboard.jsx
+    5:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   84:18  error  'e' is defined but never used                                                  no-unused-vars
+   97:18  error  'e' is defined but never used                                                  no-unused-vars
+  106:18  error  'e' is defined but never used                                                  no-unused-vars
+  340:61  error  'i' is defined but never used                                                  no-unused-vars
+
+C:\documents\miniproject\frontend\src\App.jsx
+    6:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    no-unused-vars
+   86:16  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  84 |
+  85 |             <div className="flex flex-col gap-2 px-4 flex-1 overflow-y-auto hide-scrollbar">
+> 86 |               <NavLinks />
+     |                ^^^^^^^^ This component is created during render
+  87 |             </div>
+  88 |
+  89 |             <div className="p-4 mt-auto border-t border-gray-800 space-y-2">
+
+  24 |   const closeSidebar = () => setIsSidebarOpen(false);
+  25 |
+> 26 |   const NavLinks = () => (
+     |                    ^^^^^^^
+> 27 |     <>
+     | ^^^^^^
+> 28 |       {isAdmin ? (
+     ΓÇª
+     | ^^^^^^
+> 49 |     </>
+     | ^^^^^^
+> 50 |   );
+     | ^^^^ The component is created during render here
+  51 |
+  52 |   return (
+  53 |     <div className={`flex h-screen overflow-hidden ${isDark ? 'dark' : ''}`}>                                                                                                                                                            react-hooks/static-components
+  127:16  error  'e' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    no-unused-vars
+  128:9   error  Error: Cannot access variable before it is declared
+
+`handleLogout` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+  126 |         jwtDecode(token);
+  127 |       } catch (e) {
+> 128 |         handleLogout();
+      |         ^^^^^^^^^^^^ `handleLogout` accessed before it is declared
+  129 |       }
+  130 |     } else {
+  131 |       localStorage.removeItem('token');
+
+  134 |   }, [token, isAdmin]);
+  135 |
+> 136 |   const handleLogout = () => {
+      |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 137 |     setToken(null);
+      | ^^^^^^^^^^^^^^^^^^^
+> 138 |     setIsAdmin(false);
+      | ^^^^^^^^^^^^^^^^^^^
+> 139 |     localStorage.removeItem('token');
+      | ^^^^^^^^^^^^^^^^^^^
+> 140 |     localStorage.removeItem('is_admin');
+      | ^^^^^^^^^^^^^^^^^^^
+> 141 |     toast.info('Successfully logged out.');
+      | ^^^^^^^^^^^^^^^^^^^
+> 142 |   };
+      | ^^^^^ `handleLogout` is declared here
+  143 |
+  144 |   <Router>
+  145 |     <Toaster theme="dark" position="top-right" className="font-sans" />  react-hooks/immutability
+
+C:\documents\miniproject\frontend\src\Login.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\documents\miniproject\frontend\src\Vote.jsx
+   4:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                no-unused-vars
+  14:12  error  'pageLoading' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  62:18  error  'err' is defined but never used                                                              no-unused-vars
+
+C:\documents\miniproject\frontend\src\components\newFeatures\ActivityLogs.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  37:22  error  'err' is defined but never used                                                no-unused-vars
+
+C:\documents\miniproject\frontend\src\components\newFeatures\DashboardStats.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  16:22  error  'err' is defined but never used                                                no-unused-vars
+
+C:\documents\miniproject\frontend\src\components\newFeatures\Notifications.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  16:22  error  'err' is defined but never used                                                no-unused-vars
+  31:18  error  'err' is defined but never used                                                no-unused-vars
+
+C:\documents\miniproject\frontend\src\components\newFeatures\UserProfile.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  27:18  error  'err' is defined but never used                                                no-unused-vars
+  46:18  error  'err' is defined but never used                                                no-unused-vars
+
+C:\documents\miniproject\frontend\src\utils\validators.js
+  14:42  error  Unnecessary escape character: \-  no-useless-escape
+
+Γ£û 24 problems (24 errors, 0 warnings)
+

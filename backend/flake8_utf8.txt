@@ -1,0 +1,92 @@
+﻿main.py:2:1: F401 'fastapi.security.OAuth2PasswordRequestForm' imported but unused
+main.py:8:14: E401 multiple imports on one line
+main.py:15:14: E261 at least two spaces before inline comment
+main.py:17:1: E302 expected 2 blank lines, found 1
+main.py:22:1: E302 expected 2 blank lines, found 1
+main.py:26:1: E302 expected 2 blank lines, found 1
+main.py:28:80: E501 line too long (82 > 79 characters)
+main.py:32:1: E302 expected 2 blank lines, found 1
+main.py:38:1: W293 blank line contains whitespace
+main.py:42:80: E501 line too long (130 > 79 characters)
+main.py:43:80: E501 line too long (130 > 79 characters)
+main.py:44:80: E501 line too long (131 > 79 characters)
+main.py:47:1: W293 blank line contains whitespace
+main.py:51:1: E305 expected 2 blank lines after class or function definition, found 1
+main.py:64:1: E402 module level import not at top of file
+main.py:69:1: E302 expected 2 blank lines, found 1
+main.py:69:80: E501 line too long (89 > 79 characters)
+main.py:76:80: E501 line too long (98 > 79 characters)
+main.py:82:80: E501 line too long (81 > 79 characters)
+main.py:87:1: E302 expected 2 blank lines, found 1
+main.py:89:80: E501 line too long (89 > 79 characters)
+main.py:91:80: E501 line too long (82 > 79 characters)
+main.py:92:1: W293 blank line contains whitespace
+main.py:98:80: E501 line too long (87 > 79 characters)
+main.py:100:80: E501 line too long (137 > 79 characters)
+main.py:102:80: E501 line too long (90 > 79 characters)
+main.py:105:1: W293 blank line contains whitespace
+main.py:107:32: W291 trailing whitespace
+main.py:108:39: W291 trailing whitespace
+main.py:113:1: W293 blank line contains whitespace
+main.py:122:1: W293 blank line contains whitespace
+main.py:125:1: W293 blank line contains whitespace
+main.py:126:80: E501 line too long (164 > 79 characters)
+main.py:127:1: W293 blank line contains whitespace
+main.py:130:1: E302 expected 2 blank lines, found 1
+main.py:132:80: E501 line too long (92 > 79 characters)
+main.py:133:1: W293 blank line contains whitespace
+main.py:135:41: F821 undefined name 'timedelta'
+main.py:143:80: E501 line too long (88 > 79 characters)
+main.py:144:1: W293 blank line contains whitespace
+main.py:157:80: E501 line too long (111 > 79 characters)
+main.py:159:80: E501 line too long (89 > 79 characters)
+main.py:160:80: E501 line too long (85 > 79 characters)
+main.py:163:28: F821 undefined name 'timedelta'
+main.py:163:80: E501 line too long (82 > 79 characters)
+main.py:167:80: E501 line too long (92 > 79 characters)
+main.py:169:1: E302 expected 2 blank lines, found 1
+main.py:170:80: E501 line too long (126 > 79 characters)
+main.py:173:1: W293 blank line contains whitespace
+main.py:175:8: F841 local variable 'payload' is assigned to but never used
+main.py:177:80: E501 line too long (87 > 79 characters)
+main.py:180:80: E501 line too long (99 > 79 characters)
+main.py:198:1: W293 blank line contains whitespace
+main.py:201:1: W293 blank line contains whitespace
+main.py:210:1: W293 blank line contains whitespace
+main.py:213:1: W293 blank line contains whitespace
+main.py:214:80: E501 line too long (145 > 79 characters)
+main.py:215:1: W293 blank line contains whitespace
+main.py:218:1: E302 expected 2 blank lines, found 1
+main.py:219:80: E501 line too long (102 > 79 characters)
+main.py:222:1: W293 blank line contains whitespace
+main.py:232:1: W293 blank line contains whitespace
+main.py:237:1: E302 expected 2 blank lines, found 1
+main.py:238:80: E501 line too long (107 > 79 characters)
+main.py:241:1: W293 blank line contains whitespace
+main.py:242:65: E712 comparison to True should be 'if cond is True:' or 'if cond:'
+main.py:245:1: E302 expected 2 blank lines, found 1
+main.py:246:80: E501 line too long (99 > 79 characters)
+main.py:249:1: W293 blank line contains whitespace
+main.py:250:80: E501 line too long (98 > 79 characters)
+main.py:253:1: E302 expected 2 blank lines, found 1
+main.py:262:1: E302 expected 2 blank lines, found 1
+main.py:263:80: E501 line too long (140 > 79 characters)
+main.py:266:1: W293 blank line contains whitespace
+main.py:269:1: W293 blank line contains whitespace
+main.py:278:1: W293 blank line contains whitespace
+main.py:283:1: E302 expected 2 blank lines, found 1
+main.py:284:80: E501 line too long (126 > 79 characters)
+main.py:287:1: W293 blank line contains whitespace
+main.py:288:80: E501 line too long (94 > 79 characters)
+main.py:291:1: W293 blank line contains whitespace
+main.py:293:1: W293 blank line contains whitespace
+main.py:302:1: W293 blank line contains whitespace
+main.py:306:1: E302 expected 2 blank lines, found 1
+main.py:311:1: E302 expected 2 blank lines, found 1
+main.py:312:80: E501 line too long (106 > 79 characters)
+main.py:315:1: W293 blank line contains whitespace
+main.py:318:1: W293 blank line contains whitespace
+main.py:327:1: W293 blank line contains whitespace
+main.py:331:1: E302 expected 2 blank lines, found 1
+main.py:332:80: E501 line too long (102 > 79 characters)
+main.py:338:1: W391 blank line at end of file
